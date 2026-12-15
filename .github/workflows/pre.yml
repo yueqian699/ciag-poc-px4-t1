@@ -1,0 +1,9 @@
+name: PR EVENT TEST
+on:
+  pull_request:
+    types: [opened, synchronize]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo PR-EVENT-OK
